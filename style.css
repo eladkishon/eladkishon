@@ -33,7 +33,7 @@ h1 { font-size: clamp(4rem, 15.6vw, 19rem); line-height: .86; margin: auto 0 .2e
 @keyframes draw { from { transform: scaleX(0); } }
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 64px; align-items: end; padding-top: clamp(24px, 4vh, 44px); }
 .intro p { font-size: clamp(1.2rem, 1.75vw, 1.75rem); line-height: 1.4; font-weight: 500; max-width: 36em; text-wrap: pretty; }
-nav { display: flex; gap: 24px; font-weight: 700; }
+nav { display: flex; flex-wrap: wrap; gap: 0 24px; font-weight: 700; }
 nav a { padding: 10px 0; }
 .agent-view .hero { min-height: 0; }
 
