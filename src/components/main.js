@@ -1,15 +1,9 @@
 import {h} from "hyperapp"
 import Home from "./home";
-import Api from "./api";
-import {Link,Route} from "@hyperapp/router"
 
+// Rendered directly, not by route, so it works at any address the site is served from.
 export default ({posts}, {init}) =>
 
   <div class="container" oncreate={init}>
-
-
-      <Route path="/" render={Home.bind(this,{posts})} />
-      <Route path="/api" render={Api} />
-
-
+      <Home posts={posts} />
   </div>

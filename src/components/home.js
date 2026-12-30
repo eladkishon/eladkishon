@@ -1,19 +1,31 @@
 import {h} from "hyperapp"
-import {Link, Route} from "@hyperapp/router"
 
+const work = [
+    {
+        name: "40rty",
+        link: "https://40rty.ai",
+        role: "Co-founder",
+        about: "Makes online stores readable to AI shopping agents, so they find and recommend the right products."
+    },
+    {
+        name: "NomadPoint",
+        link: "https://nomadpoint.app",
+        role: "Co-founder",
+        about: "A travel planner for long, multi-country trips. It keeps flights and stays together and counts your visa days."
+    }
+];
 
-export default ({posts}, children) =>
+export default ({posts}) =>
 
   <div>
 
       <div class="row buffer-top-half">
           <div class="twelve columns">
-              <h1>Hey, I’m Elad. 👋</h1>
+              <h1>Hey, I’m Elad. <span class="wave" aria-hidden="true">👋</span></h1>
               <h5>
-                  <a href="https://github.com/EladKeyshawn" target="_blank"> Github </a> |
-                  <a href="https://il.linkedin.com/in/elad-keyshawn-a68938119" target="_blank"> LinkedIn </a> |
-                  <a href="mailto:me@elad.636@gmail.com" target="_blank"> Email </a>
-                  {/*<a href="../../assets/files/resume.pdf" target="_blank"> Resume </a>*/}
+                  <a href="https://github.com/eladkishon" target="_blank" rel="noopener">Github</a> |{" "}
+                  <a href="https://il.linkedin.com/in/elad-keyshawn-a68938119" target="_blank" rel="noopener">LinkedIn</a> |{" "}
+                  <a href="mailto:elad@40rty.ai">Email</a>
               </h5>
 
               <div class="thick-line"></div>
@@ -21,45 +33,40 @@ export default ({posts}, children) =>
       </div>
 
       <div class="row">
-
           <div class="twelve columns">
-              {/*<Link to="/api">API</Link>*/}
-              <p> Software engineer, cyclist and travel
-                  enthusiast.
-                  <br/>
-              </p>
-
+              <p>Software engineer, cyclist and nomad. I live on the road and work from there.</p>
           </div>
       </div>
-      <div className="row">
-      <div class="twelve columns">
-              <h4>Posts</h4>
-              {/*<div class="eight columns">*/}
+
+      <div class="row section">
+          <div class="twelve columns">
+              <h4>Work</h4>
               {
-                  posts.map(post => {
-                      return <div class="">
-                          <span>{post.date}</span>
-                          <h5><a href={post.link} target="_blank">{post.title}</a></h5>
+                  work.map(item =>
+                      <div class="entry">
+                          <span>{item.role}</span>
+                          <h5><a href={item.link} target="_blank" rel="noopener">{item.name}</a></h5>
+                          <p>{item.about}</p>
                       </div>
-                  })
+                  )
               }
-
           </div>
       </div>
 
-
-      <div class="row">
-
+      <div class="row section">
           <div class="twelve columns">
-
-              {/*<h5>*/}
-                  {/*<a href="https://github.com/EladKeyshawn" target="_blank"> Github </a> |*/}
-                  {/*<a href="https://il.linkedin.com/in/elad-keyshawn-a68938119" target="_blank"> LinkedIn </a> |*/}
-                  {/*<a href="mailto:me@elad.636@gmail.com" target="_blank"> Email </a> |*/}
-                  {/*<a href="../../assets/files/resume.pdf" target="_blank"> Resume </a>*/}
-              {/*</h5>*/}
-
-
+              <h4>Posts</h4>
+              {
+                  posts.length
+                      ? posts.map(post =>
+                          <div class="entry">
+                              <span>{post.date}</span>
+                              <h5><a href={post.link} target="_blank" rel="noopener">{post.title}</a></h5>
+                          </div>
+                      )
+                      : <p>I write on <a class="inline" href="https://medium.com/@eladk" target="_blank" rel="noopener">Medium</a>.</p>
+              }
           </div>
       </div>
+
   </div>
