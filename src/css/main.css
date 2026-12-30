@@ -1,0 +1,153 @@
+html, body {
+    margin: 0;
+    width: 100%;
+    min-height: 100%;
+    color: black;
+    background-color: white;
+    /*background-image: linear-gradient(to right bottom, #051937, #071f3d, #0a2644, #0d2c4a, #113350);*/
+}
+
+
+.post p{
+    font-weight: 800;
+    text-decoration: none;
+}
+
+
+
+.buffer-top {
+    margin-top: 10%;
+}
+
+.buffer-top-half {
+    margin-top: 6%;
+}
+
+.thick-line {
+    width: 100%;
+    max-width: 538px;
+    height: 10px;
+    background-color: black;
+    margin-bottom: 15px;
+}
+
+h1, h5, h4, p, a {
+    -webkit-font-smoothing: antialiased;
+    text-shadow: rgba(0, 0, 0, 0.01) 0 0 1px;
+    font-family: 'Heebo', sans-serif;
+    color: black;
+}
+
+
+h4  {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+
+h5 {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+h5 > * {
+    text-decoration: none;
+}
+
+h1 {
+    line-height: 88px;
+    font-size: 60px;
+    font-weight: 900;
+}
+
+p {
+    width: 100%;
+    max-width: 538px;
+    font-size: 18px;
+    line-height: 27px;
+}
+
+
+/* Links: quiet until you reach for them */
+h5 a {
+    text-decoration: none;
+    background: linear-gradient(black, black) 0 100% / 0 3px no-repeat;
+    padding-bottom: 3px;
+    transition: background-size .2s ease-out;
+}
+
+h5 a:hover, h5 a:focus-visible {
+    color: black;
+    background-size: 100% 3px;
+}
+
+a.inline {
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+
+/* Work and posts share one layout */
+.section {
+    margin-top: 40px;
+    max-width: 538px;
+    padding-bottom: 8px;
+}
+
+.section h4 {
+    margin-bottom: 16px;
+}
+
+.entry {
+    margin-bottom: 28px;
+}
+
+.entry span {
+    font-family: 'Heebo', sans-serif;
+    font-size: 14px;
+    color: #595959;
+}
+
+.entry h5 {
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 6px;
+}
+
+.section p {
+    margin-bottom: 0;
+}
+
+.thick-line {
+    transform-origin: left;
+    animation: draw .7s cubic-bezier(.7, 0, .15, 1) both;
+}
+
+.wave {
+    display: inline-block;
+    transform-origin: 70% 75%;
+    animation: wave 1.6s .6s ease-in-out;
+}
+
+@keyframes draw {
+    from { transform: scaleX(0); }
+}
+
+@keyframes wave {
+    0%, 60%, 100% { transform: rotate(0); }
+    10%, 30%, 50% { transform: rotate(16deg); }
+    20%, 40% { transform: rotate(-10deg); }
+}
+
+@media (max-width: 549px) {
+    h1 {
+        font-size: 44px;
+        line-height: 56px;
+        letter-spacing: -1px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .thick-line, .wave {
+        animation: none;
+    }
+}
