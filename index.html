@@ -1,1 +1,89 @@
-<!DOCTYPE html> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title>Elad Keyshawn</title> <link rel="icon" href="46abdf07ddb24d0ed14c6c877cd61a6e.jpg"> <link rel="stylesheet" href="EladKeyshawn.css"></head> <body> <script src="EladKeyshawn.js"></script> </body> </html> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elad Kishon</title>
+<meta name="description" content="Elad Kishon co-founded 40rty, which makes online stores readable to AI shopping agents, and NomadPoint, a travel planner that counts your visa days.">
+<meta name="theme-color" content="#ffc700">
+<meta property="og:title" content="Elad Kishon">
+<meta property="og:description" content="Co-founder of 40rty and NomadPoint. Try a small working piece of each.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Plain text version">
+<link rel="preload" href="assets/heebo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Elad Kishon","jobTitle":"Co-founder","worksFor":[{"@type":"Organization","name":"40rty","url":"https://40rty.ai"},{"@type":"Organization","name":"NomadPoint","url":"https://nomadpoint.app"}],"sameAs":["https://github.com/eladkishon","https://il.linkedin.com/in/elad-keyshawn-a68938119","https://medium.com/@eladk"]}
+</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <div class="bar">
+    <span>Elad Kishon</span>
+    <a id="view" href="llms.txt">See what an agent sees</a>
+  </div>
+  <h1>Hey, I’m Elad.</h1>
+  <div class="line" aria-hidden="true"></div>
+  <div class="intro">
+    <p>I co-founded <a href="#40rty">40rty</a>, which makes online stores readable to AI shopping agents, and <a href="#nomadpoint">NomadPoint</a>, a travel planner that counts your visa days. I live on the road and work from there.</p>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/eladkishon">GitHub</a>
+      <a href="https://il.linkedin.com/in/elad-keyshawn-a68938119">LinkedIn</a>
+      <a href="https://medium.com/@eladk">Medium</a>
+    </nav>
+  </div>
+</header>
+
+<main id="human">
+  <section id="nomadpoint" aria-labelledby="np-title">
+    <h2 id="np-title">Three trips to Europe. <span class="keep">One too many.</span></h2>
+    <p class="lead">Many visitors can spend 90 days in the Schengen area in any 180. It sounds simple until you plan a third trip. The yellow block is the 180 days that matter. Drag the stays until the red is gone.</p>
+
+    <div class="trip">
+      <p class="verdict"><strong id="verdict">17 days over</strong> <span id="detail">Berlin passes the limit on 23 July.</span></p>
+      <div class="strip" id="strip">
+        <div class="window" id="window"></div>
+        <div class="year"></div>
+      </div>
+      <div class="months" aria-hidden="true"><span>Jan</span><span>Apr</span><span>Jul</span><span>Oct</span></div>
+      <button class="reset" id="reset" type="button">Put the trips back</button>
+    </div>
+
+    <p class="after">People who live out of a suitcase do this sum all the time, usually in a spreadsheet. NomadPoint does it for the passport you hold, next to your flights, stays and plans. <a href="https://nomadpoint.app">Visit NomadPoint</a></p>
+  </section>
+
+  <section id="40rty" class="shop" aria-labelledby="rt-title">
+    <h2 id="rt-title">The best shoe is in last place.</h2>
+    <p class="lead">A shopper asks an AI agent for “waterproof trail shoes in a wide fit, for rocky ground, under $150.” Ridge Runner is all of that. Its listing just doesn’t say so.</p>
+
+    <div class="market">
+      <fieldset id="facts">
+        <legend>Add to the Ridge Runner listing</legend>
+        <label><input type="checkbox" value="waterproof"><span>Waterproof membrane</span></label>
+        <label><input type="checkbox" value="wide"><span>Comes in wide (2E)</span></label>
+        <label><input type="checkbox" value="rocky"><span>5 mm lugs for rocky ground</span></label>
+      </fieldset>
+      <div class="picks">
+        <h3>The agent’s order</h3>
+        <ol id="ranking"></ol>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </div>
+
+    <p class="after">The shoe never changes, only what an agent can confirm about it. 40rty does this for real Shopify catalogs. <a href="https://40rty.ai">Visit 40rty</a></p>
+    <p class="note">The products are made up and the agent is simplified: it prefers the listing that confirms the most of the request, then the lower price.</p>
+  </section>
+</main>
+
+<main id="agent" hidden><pre tabindex="0" aria-label="This page as plain text"></pre></main>
+
+<footer>
+  <div class="line" aria-hidden="true"></div>
+  <p>Building something with agents, or planning a long trip? <a href="https://il.linkedin.com/in/elad-keyshawn-a68938119">Message me on LinkedIn</a></p>
+</footer>
+</body>
+</html>
